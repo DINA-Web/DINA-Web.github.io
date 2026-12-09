@@ -59,6 +59,11 @@ Since 2012, ethnographic and trade collections as well as the Historical Picture
 
 Networking and open use of collection information is the core of the Übersee-Museum's digital strategy.
 
+### Contacts
+
+- Volker Lohrmann
+- Michaela Grein
+
 ## Museum für Naturkunde
 
 ![image](https://user-images.githubusercontent.com/4136813/221223910-5980fb46-9346-4b26-bd12-b65d035ebffa.png)
