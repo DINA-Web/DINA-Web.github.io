@@ -8,7 +8,7 @@ repository: DINA-Web/DINA-Web.github.io
 
 # SOCIAL PROFILES
 social:
-  email: info@dina-project.net
+#  email: info@dina-project.net
   github: DINA-Web               # Can also be a github_username/repository
 
 # THEME SETTINGS (ALL OPTIONAL)
