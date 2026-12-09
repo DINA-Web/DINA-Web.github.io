@@ -13,4 +13,11 @@ The **DINA Consortium** (**DC**) is governed by an **International Steering Comm
 
 - 5.2 The ISC elects among itself a chair and a secretary, and will meet at least twice a year, using web conferencing solutions if appropriate. The ISC should maintain a DC web site.
 - 5.3 The ISC will make sure that DC goals are achieved through the work of task forces made up of volunteers who are selected by and represent the Members. DC task force members will have capabilities and resources to offer DC. New task forces and new task force members may be proposed by Members to the ISC for review and approval at any time.
+
+Steering Committee Chair
+------------------------
+
+Jonas Grieb  
+Senckenberg Gesellschaft für Naturforschung: Frankfurt am Main, Hessen, DE  
+jonas.grieb@senckenberg.de
  
