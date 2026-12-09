@@ -12,6 +12,20 @@ DINA (“DIgital information system for NAtural history data”, [https://www.di
 
 DINA is developed by the DINA consortium, an unincorporated international partnership among organizations and individuals for collaborative open-source development. The DINA consortium was founded in 2014 by six natural history collection institutions in Europe and North America. The governance model of the DINA consortium is outlined in the DINA Memorandum of Understanding. The consortium is led by an [International Steering Committee](steering-committee) (ISC) composed of members and has a permanent task force addressing technical DINA issues, the [Technical Committee](technical-committee) (TC).
 
+## Steering Committee Chair
+
+**Jonas Grieb**  
+Senckenberg Gesellschaft für Naturforschung  
+Frankfurt am Main, Hessen, DE  
+[jonas.grieb@senckenberg.de](mailto:jonas.grieb@senckenberg.de)
+
+## Technical Committee Chair
+
+**Christian Gendreau**  
+Agriculture and Agri-Food Canada  
+Ottawa, Ontario, CA  
+[christian.gendreau@agr.gc.ca](mailto:christian.gendreau@agr.gc.ca)
+
 ## Publications about DINA
 
 Bölling C, Bilkhu S, Gendreau C, Glöckler F, Macklin J, Shorthouse D (2022): **Representation of Object Provenance for Research on Natural Science Objects: Samples, parts and derivatives in DINA-compliant collection data management** Biodiversity Information Science and Standards 6: e94531. [https://doi.org/10.3897/biss.6.94531](https://doi.org/10.3897/biss.6.94531)
