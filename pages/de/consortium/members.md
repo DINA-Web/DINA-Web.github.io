@@ -12,10 +12,9 @@ Das DINA-Konsortium besteht aus mehreren internationalen Institutionen und steht
 Derzeit sind folgende Institutionen Partner des DINA-Konsortiums:
 
 - Agriculture and Agri-Food Canada, Ottawa, CA (Core Member, Gründungsmitglied)
-- Museum für Naturkunde, Berlin, DE (Core Member, Gründungsmitglied)
-- Übersee-Museum, Bremen, DE (Core Member)
 - Senckenberg – Leibniz Institution for Biodiversity and Earth System Research, Frankfurt, DE (Core Member)
-- Royal Botanic Garden Edinburgh, UK (Associate Member, Gründungsmitglied)
+- Übersee-Museum, Bremen, DE (Core Member)
+- Museum für Naturkunde, Berlin, DE (Associate Member, Gründungsmitglied)
 - Station Linné, Färjestaden, SE (Associate Member)
 
 ## Agriculture and Agri-Food Canada
@@ -26,10 +25,43 @@ Innerhalb seiner Abteilung für Wissenschaft und Technologie unterhält AAFC Sam
 
 ### Kernteilnehmer
 
-- James Macklin, Research Scientist: Botany and Biodiversity Informatics [International Steering Committee member]
-- Satpal Bilkhu, Senior Project Manager, Integrated Services Branch [Chair, Technical Committee]
-- Christian Gendreau, Senior Software Architect, Integrated Services Branch [Technical Committee member]
+- James Macklin, Research Scientist: Botany and Biodiversity Informatics [Steering Committee member]
+- Christian Gendreau, Senior Software Architect, Integrated Services Branch [Technical Committee Chair]
 - David Shorthouse, Biodiversity Data Manager, Biological Collections [Technical Committee member]
+
+## Senckenberg – Leibniz Institution for Biodiversity and Earth System Research
+<img width="50%" alt="Logo Senckenberg" src="{{ '/assets/theme/images/logo-senckenberg.png' | relative_url }}" class="img-fluid">
+Die Senckenberg Gesellschaft für Naturforschung (Leibniz Institution for Biodiversity and Earth System Research - SGN) - wurde bereits 1817 von engagierten Frankfurter Bürger*innen als Senckenbergische Naturforschende Gesellschaft gegründet. Heute ist sie eine der wichtigsten Forschungseinrichtungen rund um die biologische Vielfalt und mit dem Frankfurter Haus eines der größten Naturkundemuseen Europas. Die Senckenberg Gesellschaft für Naturforschung (SGN) ist Träger der acht Senckenberg-Forschungsinstitute und der drei Naturkundemuseen.
+
+Mit mehr als 45 Millionen Sammlungsobjekten unterhält Senckenberg die größte naturhistorische Sammlung Deutschlands. Zu seinen gesetzlichen Aufgaben gehört es, „Sammlungen als ‚Archive der Natur‘ zu pflegen und weiterzuentwickeln und sie der Wissenschaft als Forschungsinfrastruktur zur Verfügung zu stellen“.
+
+Die Mitgliedschaft von Senckenberg im DINA-Konsortium sowie die Beteiligung an verwandten Projekten wie DiSSCo und OSIRIS heben die Bemühungen hervor, die Sammlung mit 45 Millionen Exemplaren durch Digitalisierung international und offen zugänglich zu machen.
+
+### Website
+
+[https://www.senckenberg.de/](https://www.senckenberg.de/)
+
+### Kontakt
+
+- Claus Weiland  [Steering Committee member]
+- Jonas Grieb [Steering Committee Chair]
+- Anke Penzlin
+- Karsten Wesche
+
+## Übersee-Museum
+
+Als multidisziplinäre Einrichtung verfügt das Übersee-Museum über naturhistorische Sammlungen, ethnografische Sammlungen, Sammlungen zur Bremer Handelsgeschichte und eine umfangreiche Sammlung historischer Fotografien, die in einigen Fällen auch Sammlungskontexte dokumentieren und ebenfalls eng mit den kolonialen Sammlungskontexten verbunden sind. Darüber hinaus verfügt das Museum über eine Bibliothek mit umfangreicher Kolonialliteratur und ein Aktenarchiv zur Geschichte des Hauses, die die Erforschung der Sammlungskontexte unterstützen.
+
+Die Offenlegung von Sammlungskontexten (Dokumentation von Sammlern, geografischen Metadaten und Provenienzmerkmalen) ist eine wichtige Aufgabe und Herausforderung für die interdisziplinären Sammlungsbereiche mit ihren teilweise unterschiedlichen technischen Anforderungen an die Sammlungsdokumentation. Sie erfordert die sammlungsübergreifende Vernetzung von Sammlungsinformationen für die Anforderungen einer aussagekräftigen Provenienzforschung und die Schaffung von Transparenz, was ein wichtiges Anliegen des Übersee-Museums ist, das sich in diesem Zusammenhang in Fachnetzwerken engagiert und austauscht.
+
+Seit 2012 werden ethnografische und handelsbezogene Sammlungen sowie das Historische Bildarchiv im Sammlungsmanagementsystem TMS (ursprünglich TMS 2012, nach der letzten Weiterentwicklung in Version 2018) erfasst. Die 83.130 ethnografischen Objekte sind mit unterschiedlichem Indexierungsgrad vollständig digital in der Datenbank erfasst. In der Abteilung für Handelsstudien sind fast 4.900 von etwa 30.000 Objekten in TMS 2018 erfasst. Für das Historische Bildarchiv sind rund 34.000 Objekte in der Datenbank erfasst, was etwa zwei Dritteln des Gesamtbestands entspricht. Von den rund 1 Million naturhistorischen Objekten/Organismen sind 251.424 Objekte digital erfasst, davon 2.755 (Herbarbelege) mit standardisierten Digitalbildern. Weitere naturhistorische Objekte sollen im Rahmen einer Projektförderung digital erfasst werden.
+
+Die Vernetzung und offene Nutzung von Sammlungsinformationen ist Kernstück der Digitalstrategie des Übersee-Museums.
+
+### Kontakt
+
+- Volker Lohrmann
+- Michaela Grein
 
 ## Museum für Naturkunde
 
@@ -53,54 +85,6 @@ Als exzellentes Forschungsmuseum und innovative Kommunikationsplattform wollen w
 
 - Christian Bölling
 - Mareike Petersen
-
-## Übersee-Museum
-
-Als multidisziplinäre Einrichtung verfügt das Übersee-Museum über naturhistorische Sammlungen, ethnografische Sammlungen, Sammlungen zur Bremer Handelsgeschichte und eine umfangreiche Sammlung historischer Fotografien, die in einigen Fällen auch Sammlungskontexte dokumentieren und ebenfalls eng mit den kolonialen Sammlungskontexten verbunden sind. Darüber hinaus verfügt das Museum über eine Bibliothek mit umfangreicher Kolonialliteratur und ein Aktenarchiv zur Geschichte des Hauses, die die Erforschung der Sammlungskontexte unterstützen.
-
-Die Offenlegung von Sammlungskontexten (Dokumentation von Sammlern, geografischen Metadaten und Provenienzmerkmalen) ist eine wichtige Aufgabe und Herausforderung für die interdisziplinären Sammlungsbereiche mit ihren teilweise unterschiedlichen technischen Anforderungen an die Sammlungsdokumentation. Sie erfordert die sammlungsübergreifende Vernetzung von Sammlungsinformationen für die Anforderungen einer aussagekräftigen Provenienzforschung und die Schaffung von Transparenz, was ein wichtiges Anliegen des Übersee-Museums ist, das sich in diesem Zusammenhang in Fachnetzwerken engagiert und austauscht.
-
-Seit 2012 werden ethnografische und handelsbezogene Sammlungen sowie das Historische Bildarchiv im Sammlungsmanagementsystem TMS (ursprünglich TMS 2012, nach der letzten Weiterentwicklung in Version 2018) erfasst. Die 83.130 ethnografischen Objekte sind mit unterschiedlichem Indexierungsgrad vollständig digital in der Datenbank erfasst. In der Abteilung für Handelsstudien sind fast 4.900 von etwa 30.000 Objekten in TMS 2018 erfasst. Für das Historische Bildarchiv sind rund 34.000 Objekte in der Datenbank erfasst, was etwa zwei Dritteln des Gesamtbestands entspricht. Von den rund 1 Million naturhistorischen Objekten/Organismen sind 251.424 Objekte digital erfasst, davon 2.755 (Herbarbelege) mit standardisierten Digitalbildern. Weitere naturhistorische Objekte sollen im Rahmen einer Projektförderung digital erfasst werden.
-
-Die Vernetzung und offene Nutzung von Sammlungsinformationen ist Kernstück der Digitalstrategie des Übersee-Museums.
-
-## Senckenberg – Leibniz Institution for Biodiversity and Earth System Research
-<img width="50%" alt="Logo Senckenberg" src="{{ '/assets/theme/images/logo-senckenberg.png' | relative_url }}" class="img-fluid">
-Die Senckenberg Gesellschaft für Naturforschung (Leibniz Institution for Biodiversity and Earth System Research - SGN) - wurde bereits 1817 von engagierten Frankfurter Bürger*innen als Senckenbergische Naturforschende Gesellschaft gegründet. Heute ist sie eine der wichtigsten Forschungseinrichtungen rund um die biologische Vielfalt und mit dem Frankfurter Haus eines der größten Naturkundemuseen Europas. Die Senckenberg Gesellschaft für Naturforschung (SGN) ist Träger der acht Senckenberg-Forschungsinstitute und der drei Naturkundemuseen.
-
-Mit mehr als 45 Millionen Sammlungsobjekten unterhält Senckenberg die größte naturhistorische Sammlung Deutschlands. Zu seinen gesetzlichen Aufgaben gehört es, „Sammlungen als ‚Archive der Natur‘ zu pflegen und weiterzuentwickeln und sie der Wissenschaft als Forschungsinfrastruktur zur Verfügung zu stellen“.
-
-Die Mitgliedschaft von Senckenberg im DINA-Konsortium sowie die Beteiligung an verwandten Projekten wie DiSSCo und OSIRIS heben die Bemühungen hervor, die Sammlung mit 45 Millionen Exemplaren durch Digitalisierung international und offen zugänglich zu machen.
-
-### Website
-
-[https://www.senckenberg.de/](https://www.senckenberg.de/)
-
-### Kontakt
-
-- Claus Weiland  [International Steering Committee member]
-- Jonas Grieb [Technical Committee Chair]
-- Anke Penzlin
-- Karsten Wesche
-
-## Royal Botanic Garden Edinburgh
-
-Royal Botanic Garden Edinburgh (RBGE) wurde im 17. Jahrhundert als Heilkräutergarten gegründet. Heute erstreckt er sich über vier Gärten mit einer reichen Sammlung lebender Pflanzen und ist ein weltweit renommiertes Zentrum für Pflanzenwissenschaft und Bildung.
-
-### Mission
-
-*„Die Welt der Pflanzen erforschen und erklären für eine bessere Zukunft”*
-
-Ohne Pflanzen gäbe es kein Leben auf der Erde. Der RBGE züchtet und erforscht seit über 330 Jahren Pflanzen und ist daher bestens geeignet, um die Vielfalt der Pflanzenwelt weltweit zu dokumentieren und zu erhalten.
-
-Der RBGE arbeitet im Rahmen des DINA-Projekts an Lösungen für die Informationstechnologie und das Sammlungsmanagement des RBGE.
-
-### Beteiligte Personen
-
-- David Harris - Curator of the Herbarium
-- Elspeth Haston - Deputy Curator of the Herbarium
-- Robert Cubey - Plant Records Officer
-- Marios Theodoropoulos - Programmer
 
 ## Station Linné
 
