@@ -21,3 +21,10 @@ The permanent **Technical Committee** (**TC**) of the **DINA Consortium** (**DC*
 - 6.9 The TC assigns development tasks to each of the Core Member teams, and sets up an appropriate timeframe for delivery in communication with that team.
 - 6.10 Each development team is expected to finish its tasks on time according to the TC specifications. The TC is expected to have the finished software component tested and approved for inclusion in the system. A task is not considered completed until it has been approved by the TC.
 - 6.11 Each partner in the consortium is expected to administer its system installation(s) and for supporting its user community.
+
+Technical Committee Chair
+-------------------------
+
+Christian Gendreau  
+Agriculture and Agri-Food Canada  
+christian.gendreau@agr.gc.ca
